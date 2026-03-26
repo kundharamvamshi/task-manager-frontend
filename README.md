@@ -1,16 +1,40 @@
-# React + Vite
+# 📝 Task Manager Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Task Manager web application built using React. This frontend interacts with a secure backend API to provide authentication and task management features.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* 🔐 User Authentication (JWT-based login)
+* 📋 View all tasks
+* ➕ Add new tasks
+* ❌ Delete tasks
+* 🔒 Protected routes
+* 🌐 Integrated with deployed backend API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React (Vite)
+* React Router DOM
+* Axios
+* JavaScript (ES6+)
+
+---
+
+## 📦 Installation & Setup
+
+```bash
+npm install
+npm run dev
+```
+
+## 🔐 Authentication Flow
+
+* User logs in and receives JWT token
+* Token stored in browser (cookies/localStorage)
+* Token sent in Authorization header for protected APIs
+
+---
